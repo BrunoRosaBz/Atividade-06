@@ -1,0 +1,220 @@
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #E6E1C5;
+    }
+     /* Estilo para a barra de navegação */ 
+    .topo {
+        background-color: #8B4513;
+        color: white;
+        text-align: center;
+        padding: 25px 0;
+    }
+    .h1topo {
+        color: antiquewhite;
+        font-size: 36px;
+        font-family: Georgia, serif;
+    }
+
+    .ptopo {
+        font-style: italic;
+        color: #F5DEB3;
+    }
+    /* Estilo para os menus */ 
+     nav {
+        background-color: #D2691E;
+        border-bottom: 5px solid #E6E1C5;
+    }
+
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+    }
+    nav a {
+        display: block;
+        padding: 15px 30px;
+        text-decoration: none;
+        color:#F5DEB3;
+        font-weight: bold;
+        
+    }
+    /* Estilo dos botoes dos menus */ 
+    
+    .menu-item {
+    background-color: #D2691E; 
+    padding: 10px 20px;
+    text-decoration: none;
+    color: white;
+    }
+
+    /* Estilo de quando o botão está "ativo"  */
+    .ativo {
+    background-color: #8B4513; /* ficou feio precisa mudar*/
+    font-weight: bold;
+    }
+    
+    /* Estilo para corpo texto */
+    
+    .texto {
+    width: 75%;
+    margin: auto;
+    padding: 40px 0;
+    }
+
+    h1 {
+    text-align: center;
+    color: #8b3a0e;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #c46b2c;
+    padding-bottom: 10px;
+    }
+
+    h2 {
+    color: #a0522d;
+    font-size: 28px;
+    margin-top: 40px;
+    }
+
+    p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-top: 15px;
+    }
+/* Estilo para os cards */
+
+    .cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+    }
+
+    .card {
+    flex: 1;
+    background-color: #f3ecd2;
+    border: 2px solid #d2691e;
+    border-radius: 12px;
+    padding: 20px;
+    }
+
+    .card h3 {
+    color: #a0522d;
+    font-size: 20px;
+    margin-bottom: 10px;
+    }
+
+    .parceiros {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #f3ecd2;
+    border: 2px solid #d2691e;
+    border-radius: 12px;
+    }
+
+    .parceiros ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    .parceiros li {
+    margin-top: 10px;
+    }
+
+    .parceiros a {
+    color: #a0522d;
+    text-decoration: underline;
+    }
+   /* Estilo para barras laterais, card livros e titulos */
+    .secao {
+    border-left: 5px solid #d2691e;
+    padding-left: 10px;
+    }
+
+    .livro {
+    background-color: #f3ecd2;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 15px;
+    }
+
+    .livro h3 {
+    color: #a0522d;
+    font-size: 22px;
+    margin-bottom: 5px;
+    }
+    
+    .info-autor {
+    font-style: italic;
+    color: #6c3c0c; 
+    margin-bottom: 15px;
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+    }
+ /* Estilo para autores*/
+    .livro p strong {
+    color: #8b4513; 
+    }
+
+    .livro {
+    margin-bottom: 30px;
+    border: 2px solid #d2691e;
+    }
+
+    .secao h1 {
+    margin-bottom: 10px;
+    border-bottom: none; 
+    }
+    /* stilo resenha */
+    .rodaperesenha {
+    font-size: 14px;
+    color: #a0522d; 
+    margin-bottom: 20px;
+    border-bottom: 1px solid #d2691e;
+    padding-bottom: 10px;
+    }
+    .subtitulo-resenha {
+    color: #8b3a0e;
+    font-size: 20px;
+    margin: 15px 0;
+    font-family: 'Georgia', serif;
+    font-weight: normal;
+    }
+
+    .livro p strong {
+    color: #6c3c0c;
+    }
+
+    .livroresenha {
+    margin-bottom: 40px;
+    }
+    /* Estilos para a página de Contato*/
+
+    .titulo-contato {
+    color: #8b4513;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    }
+
+    .card p {
+    margin-top: 5px; 
+    margin-bottom: 5px;
+    }
+
+    .lista-servicos {
+    margin-left: 40px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    }
+
+    .lista-servicos li {
+    margin-bottom: 10px;
+    color: #333;
+    list-style-type: square; 
+    }
